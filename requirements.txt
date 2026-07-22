@@ -1,0 +1,4 @@
+# Pin Django to the latest patched 4.2 LTS release. The repo previously
+# vendored Django 4.2.5, which has known security fixes released in later
+# 4.2.x patches. Install with: pip install -r requirements.txt
+Django>=4.2.16,<5.0
